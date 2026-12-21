@@ -34,3 +34,4 @@ The label value changes from Cable kit to Network kit, while id (1) stays the sa
 ## 5. A classmate made the cabinet code `INT` and says: "It is fine, I can add the zeros again on the page." What is wrong with this? Give one cabinet code that shows it.
 
 Using INT for cabinet_code throws away leading zeros when the database stores the number, so the page cannot reliably tell which zeros were part of the original code and which were just padding. For example, 007 becomes 7 in INT, and if the page pads to three digits, 007 looks right, while a code like 0070 (if four-character codes exist) or 07 vs 007 becomes ambiguous without the original text.
+

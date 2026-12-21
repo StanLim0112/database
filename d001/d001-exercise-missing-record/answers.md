@@ -32,3 +32,4 @@ No, their table is not right, even though it has three rows. They inserted a dup
 ## 5. After you connected again, did the table still have three rows with the same `id`? What does this show about where the rows are kept?
 
 Yes, after reconnecting to `club_registrations`, the table still has three rows with the same `id` values (`1`, `2`, and `3`). This shows that rows are persisted on disk by the MySQL server rather than kept in the `mysql` client session's memory.
+
