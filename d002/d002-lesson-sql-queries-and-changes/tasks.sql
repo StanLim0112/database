@@ -16,3 +16,6 @@ CREATE TABLE tasks (
 INSERT INTO tasks (title, is_complete)
 VALUES ('Book the room', 0), ('Print name tags', 1), ('Test the projector', 0),
        ('Book the room', 0);
+
+-- Challenge
+-- INSERT INTO tasks (title) VALUES ('Buy snacks'), ('Charge the laptops');
