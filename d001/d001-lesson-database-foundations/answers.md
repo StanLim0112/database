@@ -38,3 +38,4 @@ Running the `INSERT` statement a second time added the rows, not closing and reo
 ```
 
 Card C ("Test the projector, done") is missing. Comparing only titles is not enough because both A and C share the title `'Test the projector'`, so matching on `title` alone makes it look as though both cards are present when only the `is_complete = 0` row is in the table.
+
